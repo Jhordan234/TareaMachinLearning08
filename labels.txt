@@ -1,0 +1,6 @@
+0 Jilguero Americano
+1 Lechuza
+2 Abejaruco Carmín
+3 Carpintero Velloso
+4 Pingüino Emperador
+5 Flamenco
